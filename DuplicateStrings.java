@@ -3,7 +3,7 @@ import java.util.HashSet;
 
 public class DuplicateStrings {
     public static void main(String[] args) {
-        String[] array = {"phanikanth", "ranga", "john", "mary", "smith", "phanikanth", "john", "lucy", "phanikanth"};
+        String[] array = {"phanikanth", "ranga", "john", "mary", "smith", "phanikanth", "john", "lucy", "phanikanth", "luci"};
 
         findDuplicates(array);
     }
