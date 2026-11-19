@@ -2,7 +2,7 @@ public class ArraySort
 {
     public static void main(String[] args) 
     {
-        int[] a = {6, 1, 5, 4, 7, 3, 10, 2};
+        int[] a = {6, 1, 199, 5, 4, 482, 49, 19, 7, 40, 3, 10, 2};
 
         mySort(a); 
 
